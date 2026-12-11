@@ -1,17 +1,17 @@
 {
   "title": "The Long Winter V0.3 Preview 01 — The Silent Pines",
   "status": "PREVIEW",
-  "sourceCommit": "d7dad6eb8389a8894bd1e33cbb57aa88b7bd9595",
+  "sourceCommit": "7ed1d9083b4866587b7e733c1ae6c85f0df0af6d",
   "buildMode": "preview-online",
   "saveVersion": "v0.3-preview-01-save1",
   "forestRules": "R1",
   "forestRoute": "#forest",
   "sha256": {
-    "index.html": "4fa6b59bb6f1b49ee2e72ba7c43e584de68bb24e0c8058aa9f99fada72ebf0db",
+    "index.html": "e18e2b9a8ada620b4750bdc6b8770b0e51d6ec0191c69fb8dabf7ecbdc06168a",
     "assets/normal-DaNlk8X4.css": "f261e08f7fa80abfda5ddf9bf1a0b0eb12d8fc01b39cb043266de1293387db4e",
-    "assets/normal-hYNs4zbm.js": "bd318cc512fd6b508beb290b00992c098187da1c64c4cfbff9026b7bb8c1b4f7",
+    "assets/normal-JR8hC7XP.js": "92328d5a4f18cb360c8d8e3654dd8cbab8ec584ea268f92ccbffa63891d56029",
     "assets/offline.worker-DCgAeikV.js": "0a6c19afa3dbdde6d77c5f20666bb0f54365b0599b2d0d0363d3fa67624002ba",
-    "assets/preview-CdxYCiHq.css": "a5e6ee6e5c182999ccad04bac5fc2afb32344cc4f7c40d4fd198daf155521faf",
-    "assets/preview-K9qL7qk8.js": "4d3eb45322ce7a9d66aa1d3b85683e47476c7c635e048dc163e86fba22f12934"
+    "assets/preview-BaBYY2z1.js": "ff878bb649bbc2d476eb37ad42b560828a6b69f0e778f34fc13ab5c1f1820692",
+    "assets/preview-CdxYCiHq.css": "a5e6ee6e5c182999ccad04bac5fc2afb32344cc4f7c40d4fd198daf155521faf"
   }
 }
